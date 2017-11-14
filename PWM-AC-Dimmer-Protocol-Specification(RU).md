@@ -2,7 +2,7 @@
 https://github.com/AllexSmartHouse/AllexSerialNetworkProtocol/wiki/Protocol-Specification(RU)
 
 Тип устройства(пакет INFO):  
-PWM_4C_AC_DIMMER
+DIMMER_PWM_4C_AC
 
 # Дополнительные пакеты 
 
